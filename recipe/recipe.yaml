@@ -1,5 +1,5 @@
 context:
-  version: 1.1.0
+  version: "1.1.1"
 
 package:
   name: perseo-quality
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/p/perseo-quality/perseo_quality-${{ version }}.tar.gz
-    sha256: 85dcb44e75a10ea55ebfd239bc98c460a17505a6fa3da22b1e117e338eefce07
+    sha256: bbf154a79a04754eddc11330bcb0478f51941ef027fa4fef5994def2f67f450a
 
 build:
   number: 0
